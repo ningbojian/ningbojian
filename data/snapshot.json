@@ -1,19 +1,35 @@
 {
   "schema": 5,
   "username": "ningbojian",
-  "stats_fingerprint": "sha256:6af5de8bdeed8386d5f2116eda733ae363323ea384ee23727d2da918a3b72f76",
+  "stats_fingerprint": "sha256:7c1112708622fe458d95f2fd22bc77bab40dd72b1085fdea953d1b53836fba17",
   "stats_config_hash": "sha256:3f4fbc2c0c972d83502d0ef45e800f61f5ecef628380bb3b1c1d6a7c00de005d",
   "totals": {
-    "public_repos": 14,
+    "public_repos": 17,
     "followers": 4,
     "total_stars": 5
   },
   "repos": [
     {
+      "full_name": "ningbojian/AutoIVRTel-Android",
+      "stars": 0,
+      "language": "Kotlin",
+      "pushed_at": "2026-12-11T17:30:19+00:00",
+      "desc_en": "Android call copilot: listens to the IVR, prompts you to press keys, and notifies you when it reaches a human or gets a result (AutoIVRTel client)",
+      "desc_en_src": "Android 通话副驾：听 IVR、提示按键、接通人工或拿到结果后通知你（AutoIVRTel 客户端）"
+    },
+    {
+      "full_name": "ningbojian/AutoIVRTel",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-11T17:30:16+00:00",
+      "desc_en": "Fully automated IVR phone agent: no preset menus, finds its own way through, supports both keypad and voice, and calls, waits on hold, and reaches a human on the user's behalf",
+      "desc_en_src": "全自动 IVR 智能电话 Agent：无预设菜单、自主探路、按键/语音双模态，替用户打电话、排队、接通人工"
+    },
+    {
       "full_name": "ningbojian/ningbojian",
       "stars": 2,
       "language": "",
-      "pushed_at": "2026-12-06T10:37:23+00:00",
+      "pushed_at": "2026-12-09T15:07:12+00:00",
       "short_intro": "个人主页 README 源仓库，由 profile-agent 依据 config.yaml 自动生成，展示仓库统计、语言分布与精选项目列表。",
       "short_intro_hash": "sha256:7f1e026b3b8450d61041e0158d85e90c91d082ebacbd8c1054f3321e1f0be991"
     },
@@ -63,7 +79,7 @@
       "full_name": "ningbojian/github-trending-agent",
       "stars": 1,
       "language": "TypeScript",
-      "pushed_at": "2026-12-09T03:41:22+00:00",
+      "pushed_at": "2026-12-12T14:36:06+00:00",
       "desc_zh": "GitHub Trending Agent——企业微信每日趋势摘要 + 自然语言搜索 + star 同步",
       "desc_zh_src": "GitHub Trending Agent - WeCom daily trending digest + NL search + star sync"
     },
@@ -119,10 +135,10 @@
     }
   ],
   "bio": {
-    "text": "常用Python与TypeScript开发自动化工具和AI Agent，关注GitHub工作流、LangGraph资源治理及桌面效率应用。项目有Trending企业微信日报与自然语言检索、主页README自动维护模板、LangGraph多资源守卫中间件，也涉及机械臂绘画与Django数据可视化。",
-    "text_en": "I mainly build automation tools and AI agent applications with Python and TypeScript, focusing on GitHub workflows, LangGraph resource governance, and desktop productivity. My projects include a Trending-to-WeCom daily digest with natural language search, an auto-maintained profile README template, and a LangGraph multi-resource guard middleware, along with a robotic-arm drawing project and a Django data-visualization site.",
-    "input_hash": "sha256:873e42a41793b7010c56e60803249737cd95a45054092febdbcaad03a536f92d",
-    "generated_at": "2026-12-03T00:43:54.472428+00:00",
+    "text": "主要做 AI Agent 与自动化工具的工程实践，常用 Python 和 TypeScript。代表项目有面向 LangGraph 的多资源守卫中间件、自动维护 GitHub 主页 README 的 ProfileReadmeAgent、GitHub Trending 企业微信日报，以及能自主探路的 IVR 电话 Agent。也做 OpenCV、HALCON 机械臂绘画，以及桌面待办看板、Django 数据可视化等落地项目。",
+    "text_en": "I focus on engineering work around AI agents and automation tooling, mostly in Python and TypeScript. My projects include a multi-resource guard middleware for LangGraph, ProfileReadmeAgent for auto-maintaining a GitHub profile README, a WeCom daily digest for GitHub Trending, and an IVR phone agent that explores menus on its own. I also build practical things like an OpenCV/HALCON robotic-arm drawing pipeline, a desktop to-do board, and Django data-visualization sites.",
+    "input_hash": "sha256:b984a9bb8fb29b4b2878a4a16293216a6f2788d991c89b1a0161db1b92e7c1d4",
+    "generated_at": "2026-12-12T17:03:50.119337+00:00",
     "model": "deepseek-v4.1-flash",
     "prompt_version": 2,
     "en_dropped_hash": ""
@@ -135,7 +151,7 @@
       "failed_hash": "",
       "last_input_hash": "sha256:a01d5d1609ed545905445f46dd42c99bd2041c7f71eb40dc4c64dd5538ec54ec",
       "pending": false,
-      "updated_at": "2026-12-09T15:06:18.161037+00:00"
+      "updated_at": "2026-12-12T17:02:21.371447+00:00"
     },
     "ningbojian/MultiFuncCalculator": {
       "sha": "d3daa5ecec19ed348c03eee54002e2b1fc922da9",
@@ -144,7 +160,7 @@
       "failed_hash": "",
       "last_input_hash": "sha256:cb5fa52e00afdc175db62c0a614de2e594ec17eb9f59d2e24b09b9ab415a73a1",
       "pending": false,
-      "updated_at": "2026-12-09T15:06:18.161037+00:00"
+      "updated_at": "2026-12-12T17:02:21.371447+00:00"
     },
     "ningbojian/ProfileReadmeAgent": {
       "sha": "bbfa14e60b93bc10fac8bc6cff9ddccc73f6db27",
@@ -162,7 +178,7 @@
       "failed_hash": "",
       "last_input_hash": "sha256:b5d264b272839366a8ce683ab48881375a544253e67040fa1487958e98d6233e",
       "pending": false,
-      "updated_at": "2026-12-09T15:06:18.161037+00:00"
+      "updated_at": "2026-12-12T17:02:21.371447+00:00"
     },
     "ningbojian/agri-ecommerce-platform": {
       "sha": "bab9676c0beb22a77caf7a45e94c007944dd4d3d",
@@ -171,7 +187,7 @@
       "failed_hash": "",
       "last_input_hash": "sha256:296e038d60d6f61be7c8d50cc141775511dfa33cf96bc8c86553032dd4e5f72a",
       "pending": false,
-      "updated_at": "2026-12-09T15:06:18.161037+00:00"
+      "updated_at": "2026-12-12T17:02:21.371447+00:00"
     },
     "ningbojian/phone-hotspot-proxy": {
       "sha": "5a341d54490a65b7d58ac34b5fb031b639fcf6ca",
@@ -180,17 +196,17 @@
       "failed_hash": "",
       "last_input_hash": "sha256:c4b4cb7f2cff4ef3a9ecb9de4b2dcbd4efb8d719bd7b9f8bb5336614dfe0d352",
       "pending": false,
-      "updated_at": "2026-12-09T15:06:18.161037+00:00"
+      "updated_at": "2026-12-12T17:02:21.371447+00:00"
     },
     "ningbojian/github-trending-agent": {
       "sha": "52ffb314986ad747cb40f3a891a6e488bac9853b",
-      "block_hash": "sha256:cbd1afe652c7abc3b01c3c9a31318840f36283b6b63ddf84802d0b0a52ea7d4f",
+      "block_hash": "sha256:e57f1086c6ba0041caa00c7def338c373485fa5c7ecf5cd2e5d580f3baf842df",
       "mode": "block",
       "failed_hash": "",
-      "last_input_hash": "sha256:85c9794c73d665876fc152e5751e92f6f841dc69f2e6b01bb18e28c0badd129c",
+      "last_input_hash": "sha256:b68e4f73752077839b0c247b612cff835e0a9148b4009638830c2bb8e649e019",
       "pending": false,
-      "updated_at": "2026-12-09T15:06:27.100294+00:00",
-      "block_hash_en": "sha256:5c20de11c61800f844f52c18a865a70b53f92065bfde3fa245bf7866690a1188"
+      "updated_at": "2026-12-12T17:02:29.020006+00:00",
+      "block_hash_en": "sha256:de31f7a225ac841581d570a8425dd38375a608114fcdd3baf696898a611925ee"
     },
     "ningbojian/vscode-pairlet-live": {
       "sha": "6192117209f0a2824e8f72362c8cb65ae7fdb07a",
@@ -199,7 +215,7 @@
       "failed_hash": "",
       "last_input_hash": "sha256:f67cd7abc3a1b8cf367bacf9bdbd23f210ccadb005d4a69206b71e1f8aec5599",
       "pending": false,
-      "updated_at": "2026-12-09T15:06:18.161037+00:00"
+      "updated_at": "2026-12-12T17:02:21.371447+00:00"
     },
     "ningbojian/whodunit-ops": {
       "sha": "18d6db8c82a29ea409fff6797c0d5e830d0e558d",
@@ -208,7 +224,7 @@
       "failed_hash": "",
       "last_input_hash": "sha256:c9812c7f8b3a8289520e2f20479143599aba0b0017789f006400f3a297194cb0",
       "pending": false,
-      "updated_at": "2026-12-09T15:06:18.161037+00:00"
+      "updated_at": "2026-12-12T17:02:21.371447+00:00"
     },
     "ningbojian/GameResource": {
       "sha": "f18b325ec6bd154a4ea3bfe1756aabf5f3de336a",
@@ -236,6 +252,24 @@
       "last_input_hash": "",
       "pending": false,
       "updated_at": "2026-11-21T09:58:09.396108+00:00"
+    },
+    "ningbojian/AutoIVRTel": {
+      "sha": "f76b29055aa6d89445788985f9b069b87970bdf0",
+      "block_hash": "",
+      "mode": "block",
+      "failed_hash": "",
+      "last_input_hash": "",
+      "pending": false,
+      "updated_at": "2026-12-12T17:02:21.371447+00:00"
+    },
+    "ningbojian/AutoIVRTel-Android": {
+      "sha": "2fdf879f95d9a48ffba7b368542883a95a33c100",
+      "block_hash": "",
+      "mode": "block",
+      "failed_hash": "",
+      "last_input_hash": "",
+      "pending": false,
+      "updated_at": "2026-12-12T17:02:21.371447+00:00"
     }
   },
   "repo_descriptions": {},
@@ -245,7 +279,7 @@
     "ningbojian/LangGraphResourceGuardianMiddlewareAgent",
     "ningbojian/mall"
   ],
-  "readme_last": "<!-- 此 README 由 profile-agent 自动生成：生成区随数据更新、手工微调会保留（与数据冲突处以数据为准、删除会恢复），详见 https://github.com/ningbojian/ProfileReadmeAgent/blob/main/docs/guide.md。\n     可编辑区：custom 标记之间的内容，永远保留。 -->\n🇨🇳 [中文](./README.md) · 🇺🇸 [English](./README.en.md)\n\n# 👋 你好，我是 ningbojian\n\n常用Python与TypeScript开发自动化工具和AI Agent，关注GitHub工作流、LangGraph资源治理及桌面效率应用。项目有Trending企业微信日报与自然语言检索、主页README自动维护模板、LangGraph多资源守卫中间件，也涉及机械臂绘画与Django数据可视化。\n\n---\n\n## 📊 统计信息\n\n![公开仓库](https://img.shields.io/badge/%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-14-8aa6c4?style=flat) ![Followers](https://img.shields.io/badge/Followers-4-8aa6c4?style=flat) ![总 Star](https://img.shields.io/badge/%E6%80%BB%20Star-5-8aa6c4?style=flat)\n\n<p align=\"center\">\n  <img src=\"https://github-readme-stats.vercel.app/api?username=ningbojian&amp;theme=github_dark&amp;show_icons=true&amp;hide_border=true\" alt=\"GitHub 统计卡片\" />\n  <img src=\"https://github-readme-stats.vercel.app/api/top-langs/?username=ningbojian&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true\" alt=\"语言分布卡片\" />\n  <img src=\"https://streak-stats.demolab.com/?user=ningbojian&amp;theme=github_dark&amp;hide_border=true\" alt=\"连续贡献卡片\" />\n</p>\n\n---\n\n## 🏷️ 技术标签\n\n![Python](https://img.shields.io/badge/Python-2%E2%98%85-5b7f9e?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-1%E2%98%85-5e81a8?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-0%E2%98%85-b09a3f?style=flat)\n\n---\n\n## 📌 置顶项目\n\n### ⭐ [github-trending-agent](https://github.com/ningbojian/github-trending-agent)\n\n![TypeScript](https://img.shields.io/badge/TypeScript-5e81a8?style=flat) ![stars](https://img.shields.io/github/stars/ningbojian/github-trending-agent?style=flat&label=stars&labelColor=8aa6c4&color=c9d8e8) ![forks](https://img.shields.io/github/forks/ningbojian/github-trending-agent?style=flat&label=forks&labelColor=8aa6c4&color=c9d8e8) ![last_push](https://img.shields.io/badge/last_push-2026--12--09-c9d8e8?style=flat)\n\n> GitHub Trending Agent——企业微信每日趋势摘要 + 自然语言搜索 + star 同步\n\n### ⭐ [ProfileReadmeAgent](https://github.com/ningbojian/ProfileReadmeAgent)\n\n![Python](https://img.shields.io/badge/Python-5b7f9e?style=flat) ![stars](https://img.shields.io/github/stars/ningbojian/ProfileReadmeAgent?style=flat&label=stars&labelColor=8aa6c4&color=c9d8e8) ![forks](https://img.shields.io/github/forks/ningbojian/ProfileReadmeAgent?style=flat&label=forks&labelColor=8aa6c4&color=c9d8e8) ![last_push](https://img.shields.io/badge/last_push-2026--10--27-c9d8e8?style=flat)\n\n> GitHub 个人主页 README 自动维护模板：仓库统计、置顶项目、全部仓库列表、AI 简介、中英双语，Actions 定时增量更新\n\n- ai\n- automation\n- chinese\n\n### ⭐ [LangGraphResourceGuardianMiddlewareAgent](https://github.com/ningbojian/LangGraphResourceGuardianMiddlewareAgent)\n\n![Python](https://img.shields.io/badge/Python-5b7f9e?style=flat) ![stars](https://img.shields.io/github/stars/ningbojian/LangGraphResourceGuardianMiddlewareAgent?style=flat&label=stars&labelColor=8aa6c4&color=c9d8e8) ![forks](https://img.shields.io/github/forks/ningbojian/LangGraphResourceGuardianMiddlewareAgent?style=flat&label=forks&labelColor=8aa6c4&color=c9d8e8) ![last_push](https://img.shields.io/badge/last_push-2026--11--17-c9d8e8?style=flat)\n\n> 面向开发者的 LangGraph 智能体多资源守卫 + 离线批处理优化器。\n\n- ai-agents\n- cost-control\n- guardrails\n\n---\n\n## ℹ️ 说明备注\n\n> [!NOTE]\n> 本页面由 profile-agent 自动生成于 2026-12-09 23:07（北京时间）；仓库数据来自 GitHub API，徽章数值实时刷新。\n\n![主页访问计数](https://komarev.com/ghpvc/?username=ningbojian)\n\n<!-- profile-agent:custom:start -->\n<!-- profile-agent:custom:end -->\n",
-  "readme_last_en": "<!-- This README is auto-generated by profile-agent: the generated region follows your data and your manual tweaks are preserved (data wins on conflict; deletions are restored). See https://github.com/ningbojian/ProfileReadmeAgent/blob/main/docs/guide.md.\n     Editable areas — content between the custom markers — are always preserved. -->\n🇨🇳 [中文](./README.md) · 🇺🇸 [English](./README.en.md)\n\n# 👋 Hi, I'm ningbojian\n\nI mainly build automation tools and AI agent applications with Python and TypeScript, focusing on GitHub workflows, LangGraph resource governance, and desktop productivity. My projects include a Trending-to-WeCom daily digest with natural language search, an auto-maintained profile README template, and a LangGraph multi-resource guard middleware, along with a robotic-arm drawing project and a Django data-visualization site.\n\n---\n\n## 📊 Statistics\n\n![Public repos](https://img.shields.io/badge/Public%20repos-14-8aa6c4?style=flat) ![Followers](https://img.shields.io/badge/Followers-4-8aa6c4?style=flat) ![Total stars](https://img.shields.io/badge/Total%20stars-5-8aa6c4?style=flat)\n\n<p align=\"center\">\n  <img src=\"https://github-readme-stats.vercel.app/api?username=ningbojian&amp;theme=github_dark&amp;show_icons=true&amp;hide_border=true\" alt=\"GitHub stats card\" />\n  <img src=\"https://github-readme-stats.vercel.app/api/top-langs/?username=ningbojian&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true\" alt=\"Language chart\" />\n  <img src=\"https://streak-stats.demolab.com/?user=ningbojian&amp;theme=github_dark&amp;hide_border=true\" alt=\"Contribution streak\" />\n</p>\n\n---\n\n## 🏷️ Tech Stack\n\n![Python](https://img.shields.io/badge/Python-2%E2%98%85-5b7f9e?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-1%E2%98%85-5e81a8?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-0%E2%98%85-b09a3f?style=flat)\n\n---\n\n## 📌 Pinned\n\n### ⭐ [github-trending-agent](https://github.com/ningbojian/github-trending-agent)\n\n![TypeScript](https://img.shields.io/badge/TypeScript-5e81a8?style=flat) ![stars](https://img.shields.io/github/stars/ningbojian/github-trending-agent?style=flat&label=stars&labelColor=8aa6c4&color=c9d8e8) ![forks](https://img.shields.io/github/forks/ningbojian/github-trending-agent?style=flat&label=forks&labelColor=8aa6c4&color=c9d8e8) ![last_push](https://img.shields.io/badge/last_push-2026--12--09-c9d8e8?style=flat)\n\n> GitHub Trending Agent - WeCom daily trending digest + NL search + star sync\n\n### ⭐ [ProfileReadmeAgent](https://github.com/ningbojian/ProfileReadmeAgent)\n\n![Python](https://img.shields.io/badge/Python-5b7f9e?style=flat) ![stars](https://img.shields.io/github/stars/ningbojian/ProfileReadmeAgent?style=flat&label=stars&labelColor=8aa6c4&color=c9d8e8) ![forks](https://img.shields.io/github/forks/ningbojian/ProfileReadmeAgent?style=flat&label=forks&labelColor=8aa6c4&color=c9d8e8) ![last_push](https://img.shields.io/badge/last_push-2026--10--27-c9d8e8?style=flat)\n\n> Template for automatically maintaining a GitHub profile README: repository stats, pinned projects, full repository list, AI-generated introduction, Chinese/English bilingual, scheduled incremental updates via Actions\n\n- ai\n- automation\n- chinese\n\n### ⭐ [LangGraphResourceGuardianMiddlewareAgent](https://github.com/ningbojian/LangGraphResourceGuardianMiddlewareAgent)\n\n![Python](https://img.shields.io/badge/Python-5b7f9e?style=flat) ![stars](https://img.shields.io/github/stars/ningbojian/LangGraphResourceGuardianMiddlewareAgent?style=flat&label=stars&labelColor=8aa6c4&color=c9d8e8) ![forks](https://img.shields.io/github/forks/ningbojian/LangGraphResourceGuardianMiddlewareAgent?style=flat&label=forks&labelColor=8aa6c4&color=c9d8e8) ![last_push](https://img.shields.io/badge/last_push-2026--11--17-c9d8e8?style=flat)\n\n> Developer-facing multi-resource guard + offline batch optimizer for LangGraph agents.\n\n- ai-agents\n- cost-control\n- guardrails\n\n---\n\n## ℹ️ Notes\n\n> [!NOTE]\n> This page is auto-generated by profile-agent at 2026-12-09 23:07 (UTC+8); repo data comes from the GitHub API and badge values refresh live.\n\n![Profile views](https://komarev.com/ghpvc/?username=ningbojian)\n\n<!-- profile-agent:custom:start -->\n<!-- profile-agent:custom:end -->\n",
-  "generated_at": "2026-12-09T15:07:10.186211+00:00"
+  "readme_last": "<!-- 此 README 由 profile-agent 自动生成：生成区随数据更新、手工微调会保留（与数据冲突处以数据为准、删除会恢复），详见 https://github.com/ningbojian/ProfileReadmeAgent/blob/main/docs/guide.md。\n     可编辑区：custom 标记之间的内容，永远保留。 -->\n🇨🇳 [中文](./README.md) · 🇺🇸 [English](./README.en.md)\n\n# 👋 你好，我是 ningbojian\n\n主要做 AI Agent 与自动化工具的工程实践，常用 Python 和 TypeScript。代表项目有面向 LangGraph 的多资源守卫中间件、自动维护 GitHub 主页 README 的 ProfileReadmeAgent、GitHub Trending 企业微信日报，以及能自主探路的 IVR 电话 Agent。也做 OpenCV、HALCON 机械臂绘画，以及桌面待办看板、Django 数据可视化等落地项目。\n\n---\n\n## 📊 统计信息\n\n![公开仓库](https://img.shields.io/badge/%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-17-8aa6c4?style=flat) ![Followers](https://img.shields.io/badge/Followers-4-8aa6c4?style=flat) ![总 Star](https://img.shields.io/badge/%E6%80%BB%20Star-5-8aa6c4?style=flat)\n\n<p align=\"center\">\n  <img src=\"https://github-readme-stats.vercel.app/api?username=ningbojian&amp;theme=github_dark&amp;show_icons=true&amp;hide_border=true\" alt=\"GitHub 统计卡片\" />\n  <img src=\"https://github-readme-stats.vercel.app/api/top-langs/?username=ningbojian&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true\" alt=\"语言分布卡片\" />\n  <img src=\"https://streak-stats.demolab.com/?user=ningbojian&amp;theme=github_dark&amp;hide_border=true\" alt=\"连续贡献卡片\" />\n</p>\n\n---\n\n## 🏷️ 技术标签\n\n![Python](https://img.shields.io/badge/Python-2%E2%98%85-5b7f9e?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-1%E2%98%85-5e81a8?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-0%E2%98%85-b09a3f?style=flat) ![Kotlin](https://img.shields.io/badge/Kotlin-0%E2%98%85-8368bc?style=flat)\n\n---\n\n## 📌 置顶项目\n\n### ⭐ [github-trending-agent](https://github.com/ningbojian/github-trending-agent)\n\n![TypeScript](https://img.shields.io/badge/TypeScript-5e81a8?style=flat) ![stars](https://img.shields.io/github/stars/ningbojian/github-trending-agent?style=flat&label=stars&labelColor=8aa6c4&color=c9d8e8) ![forks](https://img.shields.io/github/forks/ningbojian/github-trending-agent?style=flat&label=forks&labelColor=8aa6c4&color=c9d8e8) ![last_push](https://img.shields.io/badge/last_push-2026--12--12-c9d8e8?style=flat)\n\n> GitHub Trending Agent——企业微信每日趋势摘要 + 自然语言搜索 + star 同步\n\n### ⭐ [ProfileReadmeAgent](https://github.com/ningbojian/ProfileReadmeAgent)\n\n![Python](https://img.shields.io/badge/Python-5b7f9e?style=flat) ![stars](https://img.shields.io/github/stars/ningbojian/ProfileReadmeAgent?style=flat&label=stars&labelColor=8aa6c4&color=c9d8e8) ![forks](https://img.shields.io/github/forks/ningbojian/ProfileReadmeAgent?style=flat&label=forks&labelColor=8aa6c4&color=c9d8e8) ![last_push](https://img.shields.io/badge/last_push-2026--10--27-c9d8e8?style=flat)\n\n> GitHub 个人主页 README 自动维护模板：仓库统计、置顶项目、全部仓库列表、AI 简介、中英双语，Actions 定时增量更新\n\n- ai\n- automation\n- chinese\n\n### ⭐ [LangGraphResourceGuardianMiddlewareAgent](https://github.com/ningbojian/LangGraphResourceGuardianMiddlewareAgent)\n\n![Python](https://img.shields.io/badge/Python-5b7f9e?style=flat) ![stars](https://img.shields.io/github/stars/ningbojian/LangGraphResourceGuardianMiddlewareAgent?style=flat&label=stars&labelColor=8aa6c4&color=c9d8e8) ![forks](https://img.shields.io/github/forks/ningbojian/LangGraphResourceGuardianMiddlewareAgent?style=flat&label=forks&labelColor=8aa6c4&color=c9d8e8) ![last_push](https://img.shields.io/badge/last_push-2026--11--17-c9d8e8?style=flat)\n\n> 面向开发者的 LangGraph 智能体多资源守卫 + 离线批处理优化器。\n\n- ai-agents\n- cost-control\n- guardrails\n\n---\n\n## ℹ️ 说明备注\n\n> [!NOTE]\n> 本页面由 profile-agent 自动生成于 2026-12-13 01:03（北京时间）；仓库数据来自 GitHub API，徽章数值实时刷新。\n\n![主页访问计数](https://komarev.com/ghpvc/?username=ningbojian)\n\n<!-- profile-agent:custom:start -->\n<!-- profile-agent:custom:end -->\n",
+  "readme_last_en": "<!-- This README is auto-generated by profile-agent: the generated region follows your data and your manual tweaks are preserved (data wins on conflict; deletions are restored). See https://github.com/ningbojian/ProfileReadmeAgent/blob/main/docs/guide.md.\n     Editable areas — content between the custom markers — are always preserved. -->\n🇨🇳 [中文](./README.md) · 🇺🇸 [English](./README.en.md)\n\n# 👋 Hi, I'm ningbojian\n\nI focus on engineering work around AI agents and automation tooling, mostly in Python and TypeScript. My projects include a multi-resource guard middleware for LangGraph, ProfileReadmeAgent for auto-maintaining a GitHub profile README, a WeCom daily digest for GitHub Trending, and an IVR phone agent that explores menus on its own. I also build practical things like an OpenCV/HALCON robotic-arm drawing pipeline, a desktop to-do board, and Django data-visualization sites.\n\n---\n\n## 📊 Statistics\n\n![Public repos](https://img.shields.io/badge/Public%20repos-17-8aa6c4?style=flat) ![Followers](https://img.shields.io/badge/Followers-4-8aa6c4?style=flat) ![Total stars](https://img.shields.io/badge/Total%20stars-5-8aa6c4?style=flat)\n\n<p align=\"center\">\n  <img src=\"https://github-readme-stats.vercel.app/api?username=ningbojian&amp;theme=github_dark&amp;show_icons=true&amp;hide_border=true\" alt=\"GitHub stats card\" />\n  <img src=\"https://github-readme-stats.vercel.app/api/top-langs/?username=ningbojian&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true\" alt=\"Language chart\" />\n  <img src=\"https://streak-stats.demolab.com/?user=ningbojian&amp;theme=github_dark&amp;hide_border=true\" alt=\"Contribution streak\" />\n</p>\n\n---\n\n## 🏷️ Tech Stack\n\n![Python](https://img.shields.io/badge/Python-2%E2%98%85-5b7f9e?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-1%E2%98%85-5e81a8?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-0%E2%98%85-b09a3f?style=flat) ![Kotlin](https://img.shields.io/badge/Kotlin-0%E2%98%85-8368bc?style=flat)\n\n---\n\n## 📌 Pinned\n\n### ⭐ [github-trending-agent](https://github.com/ningbojian/github-trending-agent)\n\n![TypeScript](https://img.shields.io/badge/TypeScript-5e81a8?style=flat) ![stars](https://img.shields.io/github/stars/ningbojian/github-trending-agent?style=flat&label=stars&labelColor=8aa6c4&color=c9d8e8) ![forks](https://img.shields.io/github/forks/ningbojian/github-trending-agent?style=flat&label=forks&labelColor=8aa6c4&color=c9d8e8) ![last_push](https://img.shields.io/badge/last_push-2026--12--12-c9d8e8?style=flat)\n\n> GitHub Trending Agent - WeCom daily trending digest + NL search + star sync\n\n### ⭐ [ProfileReadmeAgent](https://github.com/ningbojian/ProfileReadmeAgent)\n\n![Python](https://img.shields.io/badge/Python-5b7f9e?style=flat) ![stars](https://img.shields.io/github/stars/ningbojian/ProfileReadmeAgent?style=flat&label=stars&labelColor=8aa6c4&color=c9d8e8) ![forks](https://img.shields.io/github/forks/ningbojian/ProfileReadmeAgent?style=flat&label=forks&labelColor=8aa6c4&color=c9d8e8) ![last_push](https://img.shields.io/badge/last_push-2026--10--27-c9d8e8?style=flat)\n\n> Template for automatically maintaining a GitHub profile README: repository stats, pinned projects, full repository list, AI-generated introduction, Chinese/English bilingual, scheduled incremental updates via Actions\n\n- ai\n- automation\n- chinese\n\n### ⭐ [LangGraphResourceGuardianMiddlewareAgent](https://github.com/ningbojian/LangGraphResourceGuardianMiddlewareAgent)\n\n![Python](https://img.shields.io/badge/Python-5b7f9e?style=flat) ![stars](https://img.shields.io/github/stars/ningbojian/LangGraphResourceGuardianMiddlewareAgent?style=flat&label=stars&labelColor=8aa6c4&color=c9d8e8) ![forks](https://img.shields.io/github/forks/ningbojian/LangGraphResourceGuardianMiddlewareAgent?style=flat&label=forks&labelColor=8aa6c4&color=c9d8e8) ![last_push](https://img.shields.io/badge/last_push-2026--11--17-c9d8e8?style=flat)\n\n> Developer-facing multi-resource guard + offline batch optimizer for LangGraph agents.\n\n- ai-agents\n- cost-control\n- guardrails\n\n---\n\n## ℹ️ Notes\n\n> [!NOTE]\n> This page is auto-generated by profile-agent at 2026-12-13 01:03 (UTC+8); repo data comes from the GitHub API and badge values refresh live.\n\n![Profile views](https://komarev.com/ghpvc/?username=ningbojian)\n\n<!-- profile-agent:custom:start -->\n<!-- profile-agent:custom:end -->\n",
+  "generated_at": "2026-12-12T17:03:50.119337+00:00"
 }

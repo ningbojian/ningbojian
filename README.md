@@ -4,13 +4,13 @@
 
 # 👋 你好，我是 ningbojian
 
-常用Python与TypeScript开发自动化工具和AI Agent，关注GitHub工作流、LangGraph资源治理及桌面效率应用。项目有Trending企业微信日报与自然语言检索、主页README自动维护模板、LangGraph多资源守卫中间件，也涉及机械臂绘画与Django数据可视化。
+主要做 AI Agent 与自动化工具的工程实践，常用 Python 和 TypeScript。代表项目有面向 LangGraph 的多资源守卫中间件、自动维护 GitHub 主页 README 的 ProfileReadmeAgent、GitHub Trending 企业微信日报，以及能自主探路的 IVR 电话 Agent。也做 OpenCV、HALCON 机械臂绘画，以及桌面待办看板、Django 数据可视化等落地项目。
 
 ---
 
 ## 📊 统计信息
 
-![公开仓库](https://img.shields.io/badge/%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-14-8aa6c4?style=flat) ![Followers](https://img.shields.io/badge/Followers-4-8aa6c4?style=flat) ![总 Star](https://img.shields.io/badge/%E6%80%BB%20Star-5-8aa6c4?style=flat)
+![公开仓库](https://img.shields.io/badge/%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-17-8aa6c4?style=flat) ![Followers](https://img.shields.io/badge/Followers-4-8aa6c4?style=flat) ![总 Star](https://img.shields.io/badge/%E6%80%BB%20Star-5-8aa6c4?style=flat)
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ningbojian&amp;theme=github_dark&amp;show_icons=true&amp;hide_border=true" alt="GitHub 统计卡片" />
@@ -22,7 +22,7 @@
 
 ## 🏷️ 技术标签
 
-![Python](https://img.shields.io/badge/Python-2%E2%98%85-5b7f9e?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-1%E2%98%85-5e81a8?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-0%E2%98%85-b09a3f?style=flat)
+![Python](https://img.shields.io/badge/Python-2%E2%98%85-5b7f9e?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-1%E2%98%85-5e81a8?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-0%E2%98%85-b09a3f?style=flat) ![Kotlin](https://img.shields.io/badge/Kotlin-0%E2%98%85-8368bc?style=flat)
 
 ---
 
@@ -30,7 +30,7 @@
 
 ### ⭐ [github-trending-agent](https://github.com/ningbojian/github-trending-agent)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-5e81a8?style=flat) ![stars](https://img.shields.io/github/stars/ningbojian/github-trending-agent?style=flat&label=stars&labelColor=8aa6c4&color=c9d8e8) ![forks](https://img.shields.io/github/forks/ningbojian/github-trending-agent?style=flat&label=forks&labelColor=8aa6c4&color=c9d8e8) ![last_push](https://img.shields.io/badge/last_push-2026--12--09-c9d8e8?style=flat)
+![TypeScript](https://img.shields.io/badge/TypeScript-5e81a8?style=flat) ![stars](https://img.shields.io/github/stars/ningbojian/github-trending-agent?style=flat&label=stars&labelColor=8aa6c4&color=c9d8e8) ![forks](https://img.shields.io/github/forks/ningbojian/github-trending-agent?style=flat&label=forks&labelColor=8aa6c4&color=c9d8e8) ![last_push](https://img.shields.io/badge/last_push-2026--12--12-c9d8e8?style=flat)
 
 > GitHub Trending Agent——企业微信每日趋势摘要 + 自然语言搜索 + star 同步
 
@@ -59,7 +59,7 @@
 ## ℹ️ 说明备注
 
 > [!NOTE]
-> 本页面由 profile-agent 自动生成于 2026-12-09 23:07（北京时间）；仓库数据来自 GitHub API，徽章数值实时刷新。
+> 本页面由 profile-agent 自动生成于 2026-12-13 01:03（北京时间）；仓库数据来自 GitHub API，徽章数值实时刷新。
 
 ![主页访问计数](https://komarev.com/ghpvc/?username=ningbojian)
 
